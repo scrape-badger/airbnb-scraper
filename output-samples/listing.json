@@ -1,0 +1,323 @@
+{
+  "room_id": "20669368",
+  "title": "Little Country Houses - Finley's Fort + hot tub",
+  "summary": "Tiny home in Mickleton · ★4.9 · 1 bedroom · 1 bed · 1 bath",
+  "description": "A stunning, hand crafted cabin with your own private jacuzzi hot tub located in the beautiful North Cotswold Countryside.  A haven to escape to for couples - we do not accept infants in this cabin.To truly relax you do not need to drive anywhere as we are just a 5 minute walk from the pretty village of Mickleton where there are 2 pubs, a village shop, deli, butchers and hotel.  IF BOOKED CHECK OUR OTHER CABINS - DAISY'S DEN, DJ'S DIGS, MIRTS MANSION AND JEDS SHEDThe spaceFinley's Fort is our replacement cabin for Poppy's Pad.  The cabin has been built to our own specifications and alongside the covered hot tub there is a covered deck with gas bbq.  Inside you will find a double bedroom, shower room with wc and open plan kitchenette and living area.  The cabin has a combination microwave, 2 ring hob, kettle, toaster and fridge with an ice box.Guest accessLocated at the end of our small touring campsite there are 3  cabins each having their own large fenced areas to provide privacy for guestsOther things to noteThe hot tub is a twin jacuzzi with jets - this is emptied, cleaned and refilled on your day of arrival so is unlikely to be hot when you arrive however should be useable during your first evening on site.WE TRY TO BE AS ENVIRONMENTALLY FRIENDLY AS POSSIBLE SO HOT TUB TOWELS ARE NOT PROVIDED – these can be arranged on request but associated laundry fees will be charged.  We also only leave a starter set of sachets of tea, coffee, milk and sugar - extras can be purchased from the local shop",
+  "room_type": "Entire home/apt",
+  "person_capacity": 2,
+  "latitude": 52.08413,
+  "longitude": -1.768,
+  "address": "Mickleton, England, United Kingdom",
+  "rating": 4.9,
+  "review_count": 340,
+  "rating_breakdown": {
+    "accuracy": 4.92,
+    "checkin": 4.94,
+    "cleanliness": 4.81,
+    "communication": 4.93,
+    "location": 4.9,
+    "value": 4.71
+  },
+  "is_superhost": true,
+  "highlights": [
+    "In Mickleton, near village life: Mickleton’s pubs and village shops are about a 5-minute walk away, with countryside paths nearby.",
+    "Covered hot tub and deck: The covered private hot tub has jets, with a covered deck and BBQ grill for outdoor downtime.",
+    "Helpful, responsive hosting: Guests often praise Tanya’s helpful, responsive hosting and clear arrival instructions."
+  ],
+  "amenities": [
+    {
+      "id": "pdp_v3_bathroom_45_20669368-0",
+      "title": "Hair dryer",
+      "subtitle": "",
+      "available": true,
+      "group": "Bathroom"
+    },
+    {
+      "id": "pdp_v3_bathroom_665_20669368-0",
+      "title": "Cleaning products",
+      "subtitle": "",
+      "available": true,
+      "group": "Bathroom"
+    },
+    {
+      "id": "pdp_v3_bathroom_77_20669368-0",
+      "title": "Hot water",
+      "subtitle": "",
+      "available": true,
+      "group": "Bathroom"
+    },
+    {
+      "id": "pdp_v3_bedroom_laundry_44_20669368-0",
+      "title": "Hangers",
+      "subtitle": "",
+      "available": true,
+      "group": "Bedroom and laundry"
+    },
+    {
+      "id": "pdp_v3_bedroom_laundry_85_20669368-0",
+      "title": "Bed linens",
+      "subtitle": "",
+      "available": true,
+      "group": "Bedroom and laundry"
+    },
+    {
+      "id": "pdp_v3_entertainment_1_20669368-0",
+      "title": "TV",
+      "subtitle": "",
+      "available": true,
+      "group": "Entertainment"
+    },
+    {
+      "id": "pdp_v3_heating_cooling_27_20669368-0",
+      "title": "Indoor fireplace",
+      "subtitle": "",
+      "available": true,
+      "group": "Heating and cooling"
+    },
+    {
+      "id": "pdp_v3_heating_cooling_30_20669368-0",
+      "title": "Heating",
+      "subtitle": "",
+      "available": true,
+      "group": "Heating and cooling"
+    },
+    {
+      "id": "pdp_v3_home_safety_35_20669368-0",
+      "title": "Smoke alarm",
+      "subtitle": "",
+      "available": true,
+      "group": "Home safety"
+    },
+    {
+      "id": "pdp_v3_home_safety_39_20669368-0",
+      "title": "Fire extinguisher",
+      "subtitle": "",
+      "available": true,
+      "group": "Home safety"
+    },
+    {
+      "id": "pdp_v3_home_safety_37_20669368-0",
+      "title": "First aid kit",
+      "subtitle": "",
+      "available": true,
+      "group": "Home safety"
+    },
+    {
+      "id": "pdp_v3_kitchen_dining_91_20669368-0",
+      "title": "Refrigerator",
+      "subtitle": "",
+      "available": true,
+      "group": "Kitchen and dining"
+    },
+    {
+      "id": "pdp_v3_kitchen_dining_89_20669368-0",
+      "title": "Microwave",
+      "subtitle": "",
+      "available": true,
+      "group": "Kitchen and dining"
+    },
+    {
+      "id": "pdp_v3_kitchen_dining_94_20669368-0",
+      "title": "Cooking basics",
+      "subtitle": "Pots and pans, oil, salt and pepper",
+      "available": true,
+      "group": "Kitchen and dining"
+    },
+    {
+      "id": "pdp_v3_kitchen_dining_93_20669368-0",
+      "title": "Dishes and silverware",
+      "subtitle": "Plates, bowls, cups, cutlery, and other utensils",
+      "available": true,
+      "group": "Kitchen and dining"
+    },
+    {
+      "id": "pdp_v3_kitchen_dining_308_20669368-0",
+      "title": "Freezer",
+      "subtitle": "",
+      "available": true,
+      "group": "Kitchen and dining"
+    },
+    {
+      "id": "pdp_v3_kitchen_dining_95_20669368-0",
+      "title": "Oven",
+      "subtitle": "",
+      "available": true,
+      "group": "Kitchen and dining"
+    },
+    {
+      "id": "pdp_v3_kitchen_dining_137_20669368-0",
+      "title": "Hot water kettle",
+      "subtitle": "",
+      "available": true,
+      "group": "Kitchen and dining"
+    },
+    {
+      "id": "pdp_v3_kitchen_dining_251_20669368-0",
+      "title": "Toaster",
+      "subtitle": "",
+      "available": true,
+      "group": "Kitchen and dining"
+    },
+    {
+      "id": "pdp_v3_kitchen_dining_626_20669368-0",
+      "title": "Barbecue utensils",
+      "subtitle": "Fuel and utensils used for grilling food",
+      "available": true,
+      "group": "Kitchen and dining"
+    },
+    {
+      "id": "pdp_v3_kitchen_dining_145_20669368-0",
+      "title": "Kitchenette",
+      "subtitle": "Space where guests can heat up and refrigerate food",
+      "available": true,
+      "group": "Kitchen and dining"
+    },
+    {
+      "id": "pdp_v3_outdoor_100_20669368-0",
+      "title": "Patio or balcony",
+      "subtitle": "",
+      "available": true,
+      "group": "Outdoor"
+    },
+    {
+      "id": "pdp_v3_outdoor_219_20669368-0",
+      "title": "Fire pit",
+      "subtitle": "",
+      "available": true,
+      "group": "Outdoor"
+    },
+    {
+      "id": "pdp_v3_outdoor_280_20669368-0",
+      "title": "Outdoor furniture",
+      "subtitle": "",
+      "available": true,
+      "group": "Outdoor"
+    },
+    {
+      "id": "pdp_v3_outdoor_99_20669368-0",
+      "title": "BBQ grill",
+      "subtitle": "",
+      "available": true,
+      "group": "Outdoor"
+    },
+    {
+      "id": "pdp_v3_parking_facilities_9_20669368-0",
+      "title": "Free parking on premises",
+      "subtitle": "",
+      "available": true,
+      "group": "Parking and facilities"
+    },
+    {
+      "id": "pdp_v3_parking_facilities_25_20669368-0",
+      "title": "Hot tub",
+      "subtitle": "",
+      "available": true,
+      "group": "Parking and facilities"
+    },
+    {
+      "id": "pdp_unavailable_8_20669368-0",
+      "title": "Kitchen",
+      "subtitle": "",
+      "available": false,
+      "group": "Not included"
+    },
+    {
+      "id": "pdp_unavailable_4_20669368-0",
+      "title": "Wifi",
+      "subtitle": "",
+      "available": false,
+      "group": "Not included"
+    },
+    {
+      "id": "pdp_unavailable_33_20669368-0",
+      "title": "Washer",
+      "subtitle": "",
+      "available": false,
+      "group": "Not included"
+    },
+    {
+      "id": "pdp_unavailable_5_20669368-0",
+      "title": "Air conditioning",
+      "subtitle": "",
+      "available": false,
+      "group": "Not included"
+    },
+    {
+      "id": "pdp_unavailable_40_20669368-0",
+      "title": "Essentials",
+      "subtitle": "",
+      "available": false,
+      "group": "Not included"
+    },
+    {
+      "id": "pdp_unavailable_36_20669368-0",
+      "title": "Carbon monoxide alarm",
+      "subtitle": "This place may not have a carbon monoxide detector. Reach out to the host with any questions.",
+      "available": false,
+      "group": "Not included"
+    },
+    {
+      "id": "pdp_unavailable_41_20669368-0",
+      "title": "Shampoo",
+      "subtitle": "",
+      "available": false,
+      "group": "Not included"
+    },
+    {
+      "id": "pdp_unavailable_57_20669368-0",
+      "title": "Private entrance",
+      "subtitle": "",
+      "available": false,
+      "group": "Not included"
+    }
+  ],
+  "house_rules": [
+    "Up to 2 overnight guests",
+    "No pets",
+    "No smoking",
+    "No parties or events",
+    "During the stay"
+  ],
+  "cancellation_policy": null,
+  "host": {
+    "name": "Tanya",
+    "is_superhost": true,
+    "about": null,
+    "highlights": [
+      "Lives in Chipping Campden, United Kingdom"
+    ],
+    "response_time": "Responds within an hour",
+    "profile_image": "https://a0.muscache.com/im/pictures/user/1ad3f6ab-abde-487e-ab57-db30162570ca.jpg"
+  },
+  "images": [
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/ef4bb1ec-8db0-4f46-8746-da01735c8b32.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/3382a25c-1af2-49dc-a85c-41d3337a0abc.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/a3d05ead-4aa3-4e75-913e-deb4ea4a762b.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/185466e1-ccec-47c9-bfff-abc6215127ed.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/27e01494-8af9-4e30-8d66-498c52f39ddc.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/a8928118-8f2a-4965-8bf2-e8ac2b1561b5.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/f076bd74-671d-460f-a111-8393047b62f0.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/cc0ba4da-3f92-45f3-8666-774537ad63e5.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/3831ac2b-28ed-4b2e-8a84-21189d216e3a.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/6968590c-7bde-45d9-8769-ba92bf31744d.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/ba4eb35a-d2e6-4a2f-8a81-5f2ca5710836.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/06c42da6-5db1-4de2-9875-b2e39c4bc645.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/73d499cf-a319-4250-af50-aee8175b3b84.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/6cb13942-e752-47ca-90ac-e1e9ffef9f67.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/bbc30286-cb72-43c5-b1de-50cbe62553c0.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/631dba32-0f16-4a30-abc7-0cc08bf46ab6.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/55a09ffb-7f15-429d-9062-c541fb6bdde2.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/96eb24c3-6620-4ce9-af10-c57591bbeddc.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/05764cf1-56af-42d7-b3d6-eef3e015ec96.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/35c9d755-93cf-4bd0-be2b-484cf6ed208e.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/973bd0b7-ede2-47a2-b7f8-f07673f89275.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/ba62b4f4-86ad-45f8-ba72-17b8ad08b2c4.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/3c4d93f3-ece5-4c6d-bd68-ee75cfd91b60.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/838de882-52f7-4374-9c01-c78f5fbff675.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/5eb2ebce-3674-4cc2-bfcb-72993160cffa.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/234fd1d6-a9fb-419a-a7a8-827158dd780d.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/ce438a21-27f6-4c24-91a6-e58efedf38d7.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-U3RheVN1cHBseUxpc3Rpbmc6MjA2NjkzNjg=/original/6b5c9091-1e16-486b-bda0-24e999d0ac2e.jpeg"
+  ],
+  "listing_url": "https://www.airbnb.com/rooms/20669368"
+}
