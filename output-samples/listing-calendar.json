@@ -8,7 +8,7 @@
         {
           "date": "2026-12-01",
           "available": false,
-          "bookable": false,
+          "bookable": null,
           "available_for_checkin": false,
           "available_for_checkout": false,
           "min_nights": 2,

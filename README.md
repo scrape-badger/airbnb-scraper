@@ -189,7 +189,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (25 KB)
+[Node.js](examples/nodejs/search.mjs) · [cURL](examples/curl/search.sh) · [Output sample](output-samples/search.json) (26 KB)
 
 ### Get listing details
 
@@ -350,56 +350,56 @@ A real response from `GET /v1/airbnb/search`, trimmed to the first items of each
   "count": 18,
   "listings": [
     {
-      "room_id": "1137447833853428432",
-      "name": "Bloom House Hotel & Spa, Classic room",
-      "title": "Bloom House Hotel & Spa",
+      "room_id": "1466424478487408542",
+      "name": "The Social Hub Paris La Défense, Standard twin",
+      "title": "The Social Hub Paris La Défense",
       "rating": 4.87,
-      "review_count": 140,
-      "rating_label": "4.87 (140)",
+      "review_count": 286,
+      "rating_label": "4.87 (286)",
       "price": {
-        "label": "$749 for 3 nights",
-        "price": "$749",
+        "label": "$281 for 3 nights",
+        "price": "$281",
         "qualifier": null,
-        "amount": 749.0,
+        "amount": 281.0,
         "currency": "$",
         "original_price": null
       },
       "badges": [
         "Featured hotel"
       ],
-      "latitude": 48.8815,
-      "longitude": 2.3626,
+      "latitude": 48.8846,
+      "longitude": 2.2438,
       "images": [
-        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1608222286903470928/original/68e29b53-08db-44fe-bdbf-e4cb66ef3255.jpeg",
-        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1608222286903470928/original/f94c1d52-d0ce-4b4b-87ca-b40d60449136.jpeg"
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1668859609011922216/original/0ecd085a-27dc-48ab-97ad-1b30cfe15f1a.jpeg",
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1668859609011922216/original/c065604d-28c4-401f-80c7-f74362894c11.jpeg"
       ],
-      "listing_url": "https://www.airbnb.com/rooms/1137447833853428432"
+      "listing_url": "https://www.airbnb.com/rooms/1466424478487408542"
     },
     {
-      "room_id": "1650119704965710740",
-      "name": "Hôtel Madeleine de Senlis, Standard room",
-      "title": "Hôtel Madeleine de Senlis",
-      "rating": 4.9,
-      "review_count": 59,
-      "rating_label": "4.9 (59)",
+      "room_id": "1708556196851961820",
+      "name": "B&B HOTEL Paris Gennevilliers Asnieres, Twin Room",
+      "title": "B&B HOTEL Paris Gennevilliers Asnieres",
+      "rating": 4.35,
+      "review_count": 46,
+      "rating_label": "4.35 (46)",
       "price": {
-        "label": "$1,028 for 3 nights",
-        "price": "$1,028",
+        "label": "$239 for 3 nights",
+        "price": "$239",
         "qualifier": null,
-        "amount": 1028.0,
+        "amount": 239.0,
         "currency": "$",
         "original_price": null
       },
       "badges": [
         "Featured hotel"
       ],
-      "latitude": 48.8462,
-      "longitude": 2.3425,
+      "latitude": 48.9317,
+      "longitude": 2.2868,
       "images": [
-        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1683355933683153628/original/54d07765-66de-4458-bf7b-2abb8d4eba43.jpeg",
-        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1683355933683153628/original/9b8addbc-fa9c-47ec-92d2-77bcf545b949.jpeg"
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1730465895103059841/original/ac190489-8664-4115-9047-cfa3dc275ca9.jpeg",
+        "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1730465895103059841/original/6e4b9170-f7b6-4e91-82c4-4645f6305370.jpeg"
       ],
-      "listing_url": "https://www.airbnb.com/rooms/1650119704965710740"
+      "listing_url": "https://www.airbnb.com/rooms/1708556196851961820"
     }
   ]
 }
